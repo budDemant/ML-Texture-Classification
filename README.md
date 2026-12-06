@@ -1,33 +1,26 @@
 # Texture Image Classification
 
-[CONCISE PROJECT DESCRIPTION IN PARAGRAPH FORM]
-
-## Project Overview
-- **Heading bullet**
-  - Subheading bullet
-
+This project demonstrates in Jupyter Notebook and using a standard image textures database, image classification using support vector machine learning through two different feature extraction methods: local binary patterns (LBP), and histogram of oriented gradients (HOG).
 
 ## How It Works
 1. **Load the KTH-TIPS2-b dataset**
-   - WIP
+   - loadData.ipynb accesses the locally stored texture images, sorted by material, and reads them into the Notebook
 2. **Splitting the data**
-   - *GroupShuffleSplit*: Split by sample, not a standard random train_test_split
-   - e.g. train on 3 samples, validate/test on remaining sample
-3. **Label encoding**
-   - *LabelEncoder* function maps 11 material names to integers 0-10
-   - 
-4. **LBP preprocessing and execution**
+   - *GroupShuffleSplit*: Split by sample, as opposed to a standard random train_test_split
+   - E.g., current implementation trains on 3 samples, then validates/tests on the remaining sample
+3. **LBP preprocessing and execution**
    - Convert images to grayscale
    - Compute normalized histogram (np.histogram?) of LBP codes (2D texture map --> 1D feature vector for scikit-learn)
-   - 
-5. **HOG preprocessing and execution**
-   - WIP
-6. **Feature caching**
-   - Helper function for saving extracted feature matrices to disk (np.save, .npy data folder)
-7. **Evaluation
+4. **HOG preprocessing and execution**
+   - Convert images to grayscale
+   - Compute normalized histogram of oriented gradients
+5. **Classifier training**
+   - Fit HOG-based and LBP-based SVMs with split training data
+   - Predict both SVM classifiers using split testing data
+6. **Evaluation**
    - Overall classification accuracy score
-   - Per-class accuracy function
-   - Confusion matrix plotting function
+   - Confusion matrix plot
+
 ## Technologies Used
 Software | Recommended Version
 -------- | -------------------
@@ -107,9 +100,6 @@ Once all dependencies have been installed and while the virtual environment is a
 ```bash
 jupyter notebook
 ```
-
-## Getting Started
-1. WIP
 
 ## Potential Extensions
 - WIP 
