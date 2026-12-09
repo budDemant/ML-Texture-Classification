@@ -1,0 +1,13 @@
+Test accuracy: 64.81%
+Per-class accuracy (correct / support):
+aluminium_foil: 104/108 = 96.30%
+brown_bread: 56/108 = 51.85%
+corduroy: 30/108 = 27.78%
+cork: 78/108 = 72.22%
+cotton: 62/108 = 57.41%
+cracker: 101/108 = 93.52%
+lettuce_leaf: 93/108 = 86.11%
+linen: 33/108 = 30.56%
+white_bread: 101/108 = 93.52%
+wood: 108/108 = 100.00%
+wool: 4/108 = 3.70%
