@@ -1,0 +1,17 @@
+                precision    recall  f1-score   support
+
+aluminium_foil       0.51      0.17      0.25       108
+   brown_bread       0.12      0.08      0.10       108
+      corduroy       0.28      0.34      0.31       108
+          cork       0.19      0.20      0.20       108
+        cotton       0.08      0.11      0.09       108
+       cracker       0.21      0.14      0.17       108
+  lettuce_leaf       0.36      0.39      0.37       108
+         linen       0.18      0.26      0.21       108
+   white_bread       0.16      0.14      0.15       108
+          wood       0.45      0.60      0.52       108
+          wool       0.14      0.12      0.13       108
+
+      accuracy                           0.23      1188
+     macro avg       0.24      0.23      0.23      1188
+  weighted avg       0.24      0.23      0.23      1188
