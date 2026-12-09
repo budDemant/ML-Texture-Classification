@@ -102,7 +102,8 @@ jupyter notebook
 ```
 
 ## Potential Extensions
-- WIP 
+- **Improving the dataset:** The dataset has four physical samples per material; the many images from each sample don't equal many independent specimens. Adding more specimens from different sources and capture conditions could improve model accuracy.
+- **Retaining color information:** The dataset images used are in color, but both feature extractors tested require grayscale conversion. It's possible that a different feature extractor taking advantage of the color data could be used to boost accuracy.
 
 ## License
 MIT License
