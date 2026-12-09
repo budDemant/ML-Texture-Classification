@@ -1,0 +1,10 @@
+{'svm__C': 0.1, 'svm__gamma': 'scale'}: mean=0.5358, std=0.0379
+{'svm__C': 0.1, 'svm__gamma': 0.01}: mean=0.3929, std=0.0514
+{'svm__C': 0.1, 'svm__gamma': 1}: mean=0.5484, std=0.0392
+{'svm__C': 1, 'svm__gamma': 'scale'}: mean=0.6218, std=0.0425
+{'svm__C': 1, 'svm__gamma': 0.01}: mean=0.5532, std=0.0459
+{'svm__C': 1, 'svm__gamma': 1}: mean=0.5976, std=0.0338
+{'svm__C': 10, 'svm__gamma': 'scale'}: mean=0.6124, std=0.0435
+{'svm__C': 10, 'svm__gamma': 0.01}: mean=0.6214, std=0.0581
+{'svm__C': 10, 'svm__gamma': 1}: mean=0.5930, std=0.0301
+Best: {'svm__C': 1, 'svm__gamma': 'scale'}, mean accuracy=0.6218
