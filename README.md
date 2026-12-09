@@ -114,8 +114,8 @@ jupyter notebook
 ![Results](results/baseline/baseline_confusion_matrices.png)
 **Overall performance:** LBP + Linear SVM reached 57.15% accuracy. HOG + Linear SVM reached 23.23%. LBP performed substantially better.
 
-**Common errors:** Cotton, linen, and wool had low recall for both methods. For example, Wool was mistaken for linen 5 times with LBP and 23 times with HOG.
- 
+**Common errors:** cotton, linen, and wool had low recall for both methods. For example, wool was mistaken for linen 5 times with LBP and 23 times with HOG.
+
 ## Potential Extensions
 - **Improving the dataset:** The dataset has four physical samples per material; the many images from each sample don't equal many independent specimens. Adding more specimens from different sources and capture conditions could improve model accuracy.
 - **Retaining color information:** The dataset images used are in color, but both feature extractors tested require grayscale conversion. It's possible that a different feature extractor taking advantage of the color data could be used to boost accuracy.
