@@ -12,4 +12,4 @@ matplotlib==3.11.2
 
 # Jupyter Notebook
 notebook==7.6.5
-ipykernel==0.2.4
+ipykernel==7.4.0
