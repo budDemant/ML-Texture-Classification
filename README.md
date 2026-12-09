@@ -2,6 +2,16 @@
 
 This project demonstrates in Jupyter Notebook and using a standard image textures database, image classification using support vector machine learning through two different feature extraction methods: local binary patterns (LBP), and histogram of oriented gradients (HOG).
 
+## The Dataset: *KTH-TIPS2-b*
+![Imaged Materials](assets/kth-tips.PNG)
+
+KTH-TIPS includes:
+- 11 different materials
+- 4 samples/material
+- 108 pictures/sample
+- 4,752 images total
+- 3 samples for training, 1 for validation/test
+
 ## How It Works
 1. **Load the KTH-TIPS2-b dataset**
    - loadData.ipynb accesses the locally stored texture images, sorted by material, and reads them into the Notebook
@@ -100,7 +110,12 @@ Once all dependencies have been installed and while the virtual environment is a
 ```bash
 jupyter notebook
 ```
+## Results
+![Results](results/baseline/baseline_confusion_matrices.png)
+**Overall performance:** LBP + Linear SVM reached 57.15% accuracy. HOG + Linear SVM reached 23.23%. LBP performed substantially better.
 
+**Common errors:** Cotton, linen, and wool had low recall for both methods. For example, Wool was mistaken for linen 5 times with LBP and 23 times with HOG.
+ 
 ## Potential Extensions
 - **Improving the dataset:** The dataset has four physical samples per material; the many images from each sample don't equal many independent specimens. Adding more specimens from different sources and capture conditions could improve model accuracy.
 - **Retaining color information:** The dataset images used are in color, but both feature extractors tested require grayscale conversion. It's possible that a different feature extractor taking advantage of the color data could be used to boost accuracy.
